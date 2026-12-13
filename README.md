@@ -49,3 +49,8 @@ PRCP-1002-HandwrittenDigits/
 ├── PRCP-1002-HandwrittenDigits-Final.ipynb   # Complete EDA, Modeling & Evaluation Notebook
 ├── README.md                                 # Project Documentation
 └── Data/                                     # Optional local CSV / IDX / NPZ archive (auto-fallback to Keras/OpenML)
+
+Setup & Execution
+Bash
+pip install numpy pandas scipy matplotlib seaborn scikit-learn tensorflow jupyter
+Open PRCP-1002-HandwrittenDigits-Final.ipynb in Jupyter Notebook, JupyterLab, or VS Code and run Kernel → Restart & Run All (RANDOM_STATE = 42 ensures full reproducibility).
